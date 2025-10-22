@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Clientes Sem Pedido</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #f4f7f6; /* Fundo levemente cinza */
+        }
+        
+        /* Estilo do Título */
+        h1 {
+            color: #2c3e50;
+            text-align: center; /* Centraliza o título */
+            margin-bottom: 30px;
+            border-bottom: 2px solid #3498db; /* Linha azul de separação */
+            padding-bottom: 10px;
+        }
+        
+        /* Estilo da Tabela */
+        table {
+            width: 90%; /* Deixa a tabela um pouco menor que 100% */
+            margin: 0 auto; /* Centraliza a tabela na página */
+            border-collapse: collapse;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+            background-color: #ffffff; /* Fundo branco para a tabela */
+        }
+        
+        /* Estilo do Cabeçalho da Tabela */
+        thead th {
+            background-color: #3498db; /* Cor de fundo azul */
+            color: white; /* Texto branco */
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: 600; /* Texto um pouco mais forte */
+            letter-spacing: 0.5px;
+            text-transform: uppercase; /* Deixa o texto do cabeçalho em maiúsculas */
+        }
+
+        /* Estilo das Células de Dados */
+        tbody td {
+            border: 1px solid #e0e6e8;
+            padding: 10px 15px;
+            color: #333;
+        }
+        
+        /* Listras para facilitar a leitura */
+        tbody tr:nth-child(even) {
+            background-color: #ecf0f1; /* Listra cinza claro */
+        }
+        
+        /* Efeito ao passar o mouse */
+        tbody tr:hover {
+            background-color: #d8e6f1; /* Cor suave ao passar o mouse */
+            cursor: default;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Clientes que ainda não fizeram pedido</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Customer Id</th>
+                <th>Company Name</th>
+                <th>Contact Name</th>
+                <th>Contact Title</th>
+                <th>Address</th>
+                <th>City</th>
+                <th>Region</th>
+                <th>Postal Code</th>
+                <th>Country</th>
+                <th>Phone</th>
+                <th>Fax</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>FISSA</td>
+                <td>FISSA Fábrica Inter. Salchichas S.A.</td>
+                <td>Diego Riel</td>
+                <td>Accounting Manager</td>
+                <td>C/ Moralzarzal, 86</td>
+                <td>Madrid</td>
+                <td></td>
+                <td>28034</td>
+                <td>Spain</td>
+                <td>(91) 555 94 44</td>
+                <td>(91) 555 55 91</td>
+            </tr>
+            <tr>
+                <td>PARIS</td>
+                <td>Paris spécialités</td>
+                <td>Marie Bertrand</td>
+                <td>Owner</td>
+                <td>265, boulevard Charonne</td>
+                <td>Paris</td>
+                <td></td>
+                <td>75012</td>
+                <td>France</td>
+                <td>(1) 42.34.22.42</td>
+                <td>(1) 42.34.22.42</td>
+            </tr>
+            </tbody>
+    </table>
+</body>
+</html>
